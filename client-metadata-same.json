@@ -1,0 +1,7 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/yas413/ripio-mcp-owned-client-20261204@main/client-metadata-same.json",
+  "client_name": "Owned Ripio MCP Research Client Same Origin",
+  "redirect_uris": [
+    "https://cdn.jsdelivr.net/gh/yas413/ripio-mcp-owned-client-20261204@main/oauth-callback"
+  ]
+}
